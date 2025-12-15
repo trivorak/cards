@@ -1,0 +1,5 @@
+ingest_location = "/Users/drake/git/cards/ingest/"
+audio_location = "/Users/drake/git/cards/audio/"
+processed_location = "/Users/drake/git/cards/processed/"
+database = "/Users/drake/git/cards/cards.db"
+errors = "/Users/drake/git/cards/errors/"
